@@ -1,5 +1,12 @@
 [
   {
+    "run_id": 52393491045,
+    "completed_at": "2026-12-28T21:53:59.823835+00:00",
+    "articles_added": 4,
+    "articles_failed": 0,
+    "status": "success"
+  },
+  {
     "run_id": 52146755111,
     "completed_at": "2026-12-27T17:42:12.954262+00:00",
     "articles_added": 4,
@@ -1388,13 +1395,6 @@
   {
     "run_id": 27832719392,
     "completed_at": "2026-06-19T14:51:36.113222+00:00",
-    "articles_added": 4,
-    "articles_failed": 0,
-    "status": "success"
-  },
-  {
-    "run_id": 27768274071,
-    "completed_at": "2026-06-18T14:55:21.904514+00:00",
     "articles_added": 4,
     "articles_failed": 0,
     "status": "success"
